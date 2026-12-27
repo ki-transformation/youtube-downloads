@@ -1,0 +1,1 @@
+Das ist meine eigene Website. Lies index.html, kontakt.php und nginx.conf. Finde Sicherheitslücken und erkläre mir je Lücke in einem Satz, warum sie ein Problem ist und wie ich sie schließe. Sortiere nach Dringlichkeit. Ändere keine Datei und starte keine Befehle.
