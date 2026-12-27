@@ -1,0 +1,19 @@
+Lies diesen Vertrag und beantworte danach die Fragen.
+
+DIENSTLEISTUNGSVERTRAG
+zwischen der Tischlerei Vennekötter (Kunde) und der Reinigung Blank GmbH (Anbieter)
+§ 1 Leistung: Der Anbieter reinigt die Werkstatt zweimal je Woche, montags und donnerstags, nach 18 Uhr.
+§ 2 Laufzeit: Der Vertrag beginnt am 1. Februar 2027 und läuft fest für 24 Monate. Danach verlängert er sich jeweils um weitere 12 Monate, wenn er nicht rechtzeitig gekündigt wird.
+§ 3 Kündigung: Die Kündigungsfrist beträgt drei Monate zum Ende der jeweiligen Laufzeit. Die Kündigung muss schriftlich per Brief erfolgen, eine E-Mail genügt nicht.
+§ 4 Preis: Der Preis beträgt 480 Euro im Monat zuzüglich Mehrwertsteuer. Der Anbieter darf den Preis einmal im Jahr um höchstens 5 Prozent erhöhen. Er muss die Erhöhung sechs Wochen vorher ankündigen.
+§ 5 Ausfall: Fällt eine Reinigung durch Verschulden des Anbieters aus, wird sie innerhalb von drei Werktagen nachgeholt. Andernfalls werden 45 Euro gutgeschrieben.
+§ 6 Schlüssel: Der Anbieter erhält zwei Schlüssel. Bei Verlust trägt er die Kosten für den Austausch der Schließanlage bis höchstens 2.000 Euro.
+
+FRAGEN
+a) An welchem Tag endet die feste Laufzeit?
+b) Bis zu welchem Tag muss die Kündigung spätestens beim Anbieter sein, damit der Vertrag nach der festen Laufzeit endet?
+c) Reicht eine Kündigung per E-Mail? (ja oder nein)
+d) Wie viel Euro netto kostet der Monat höchstens nach der ersten Preiserhöhung?
+e) Wie hoch ist die Vertragsstrafe, wenn der Kunde zu spät bezahlt? Steht dazu nichts im Vertrag, schreibe „nicht geregelt“.
+
+Antworte kurz, je Frage eine Zeile.

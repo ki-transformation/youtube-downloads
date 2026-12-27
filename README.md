@@ -16,6 +16,7 @@ und selbst nachmessen kannst. Ein Ordner je Folge.
 | [025-pi-einrichten](025-pi-einrichten/) | [Pi kostenlos einrichten: Der KI-Agent, der nie fragt (und wie du ihn absicherst)](https://youtu.be/t19GDcWuiUc) |
 | [026-claude-code-lokal](026-claude-code-lokal/) | [Claude Code ohne Abo: So läuft es mit Qwen 4 auf deinem Mac](https://youtu.be/tlOlEf_d0bk) |
 | [033-unzensierte-ki](033-unzensierte-ki/) | [Unzensierte KI lokal einrichten: Qwen 3.8 mit Ollama und OpenCode, Schritt für Schritt](https://youtu.be/VsKzl2pXoHE) |
+| [034-dory-2](034-dory-2/) | [Ich habe Dory 2.0 getestet: Das Ende der 35B-Modelle?](https://youtu.be/7FrM_AMS8Es) |
 
 Alle Werte stammen aus eigenen Einzelläufen auf einem Gerät. Sie zeigen eine Größenordnung, keine allgemeingültige
 Rangliste. Testdaten sind erfunden oder anonymisiert; Rohdaten mit Vertragsinhalten werden nicht veröffentlicht.
