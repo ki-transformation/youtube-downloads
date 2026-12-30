@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/JNFblIbUixE · Test vom 19. bis 22.12.2026
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/deepseek-gegen-mistral-5-nano/
+
 Hier findest du alle zwölf Aufgaben aus dem Video, die Regeln und meine Einstellungen für beide Modelle. Damit kannst du
 den Test mit deinem eigenen Modell nachmachen, lokal oder aus der Cloud.
 

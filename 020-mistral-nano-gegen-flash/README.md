@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/xsTU6Vz3FII · Test vom 19. bis 21.12.2026
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/mistral-5-nano-gegen-flash/
+
 Hier findest du alle zwölf Aufgaben aus dem Video und die Regeln, mit denen beide Modelle sie bekommen haben. Damit
 kannst du den Test mit deinem eigenen Modell nachmachen, lokal oder aus der Cloud.
 

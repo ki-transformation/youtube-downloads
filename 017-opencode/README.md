@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/U_DmyVQ7_K0 · Tests vom 19.12.2026 mit OpenCode 2.5.1
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/opencode-2-einrichten/
+
 Hier findest du alles, um den Test aus dem Video selbst nachzumachen: das Testprojekt mit zwölf Rechnungen, die Aufgabe,
 meine `opencode.json` zum Absichern und den Prüfer samt Befehl `/prüfen`.
 

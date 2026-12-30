@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/5V3aDxqIi1k · Messung am 16.12.2026
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/qwen-4-gegen-qwen-3-8-flash-next/
+
 ## Aufbau
 - Gerät: MacBook Pro, Apple M5 Max, 128 GB Arbeitsspeicher
 - Programm: oMLX (lokaler Modellserver für Apple Silicon)

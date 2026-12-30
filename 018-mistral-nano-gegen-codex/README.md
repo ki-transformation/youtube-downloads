@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/2l_nuCa31EY · Bautest vom 19. bis 21.12.2026
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/mistral-5-nano-gegen-codex/
+
 Hier findest du alle zwölf Aufgaben aus dem Video und den Rahmen, mit dem jedes Modell sie bekommen hat. Damit kannst du
 den Test mit deinem eigenen Modell nachmachen, lokal oder aus der Cloud.
 

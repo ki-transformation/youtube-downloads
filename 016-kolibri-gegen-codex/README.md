@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/FUiaeFrDr3g · Tests vom 17. und 18.12.2026
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/kolibri-gegen-codex/
+
 Hier findest du alles, um den Test aus dem Video selbst nachzumachen: die Aufgabe, das Prüfskript mit den 20 Tests,
 die Lösungen aus dem Video, die Befehle zum Verkleinern von Kolibri und meine Einstellung für den Agenten Pi mit
 Sandbox.

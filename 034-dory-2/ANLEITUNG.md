@@ -2,6 +2,8 @@
 
 Zum Video: https://youtu.be/7FrM_AMS8Es
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/dory-2-testen/
+
 1. Öffne `vertrag-mit-fragen.txt`, kopiere den ganzen Text und füge ihn in die KI ein, die du sonst benutzt.
 2. Schau dir die Antwort auf Frage b an.
 

@@ -1,5 +1,7 @@
 # Claude Code mit lokalem Modell: Einstellungsdatei
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/claude-code-ohne-abo/
+
 Stand 24.12.2026, getestet auf dem Mac mit Claude Code 2.1.358 und Ollama 0.40.21. Nötig ist mindestens Claude Code 2.1.314 (prüfen mit `claude --version`). Anthropic unterstützt Claude Code mit fremden Modellen offiziell nicht.
 
 ## Einrichten

@@ -2,6 +2,8 @@
 
 Video: https://youtu.be/J_dBAA-xbCE · Messung am 17.12.2026
 
+Anleitung zum Nachmachen: https://ki-transformation.com/videos/lokale-ki-verstehen/
+
 ## Aufbau
 - Gerät: MacBook Pro, Apple M5 Max, 128 GB Arbeitsspeicher, macOS 27.2.1
 - Programm: Ollama 0.40.21
